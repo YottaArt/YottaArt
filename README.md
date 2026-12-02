@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Yotta 👋
 
-<!--
-**YottaArt/YottaArt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Game & Software Developer
 
-Here are some ideas to get you started:
+I'm currently developing my programming skills through personal and academic projects, with a particular interest in game development and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning how systems work, solving programming problems and turning ideas into functional projects.
+
+## Technologies & Tools
+
+- **Languages:** C++, C#
+- **Game Engines:** Unreal Engine 5, Unity
+- **Development Tools:** Visual Studio, Git, GitHub
+- **3D Modelling:** Blender
+
+Currently improving my programming fundamentals and learning to design and implement systems more independently.
+
+## 3D Modelling
+
+Alongside programming, I also work with Blender to create 3D models.
+
+I have experience creating different types of 3D assets and exploring modelling techniques.
+
+**3D Portfolio:** [ArtStation](https://www.artstation.com/romanr_3d)
